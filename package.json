@@ -1,0 +1,28 @@
+{
+  "name": "apiendpoint",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "api",
+    "rest",
+    "bfhl",
+    "node",
+    "express"
+  ],
+  "author": "",
+  "license": "ISC",
+  "description": "REST API endpoint for BFHL challenge with /bfhl POST route",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.0.1",
+    "express-validator": "^7.2.1",
+    "helmet": "^8.1.0",
+    "morgan": "^1.10.1"
+  }
+}
