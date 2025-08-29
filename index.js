@@ -135,7 +135,7 @@ app.post('/bfhl', validateBfhlInput, (req, res) => {
         const response = {
             is_success: true,
             user_id: "soumil_gupta_27062004", 
-            email: "i.soumilgupta@gmail.com",
+            email: "soumil.gupta2022@vitstudent.ac.in",
             roll_number: "22BCI0319",
             odd_numbers: result.odd_numbers,
             even_numbers: result.even_numbers,
